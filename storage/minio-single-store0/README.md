@@ -6,4 +6,6 @@ Although Minio was deprecated via license change in late 2025, there are project
 
 Gateway API resources have also recently been added.
 
+- Recent `2026-06-18` release version addresses several security issues, see [Release Notes](https://github.com/pgsty/minio/releases/tag/RELEASE.2026-06-18T00-00-00Z) for more information.
+
 ---
