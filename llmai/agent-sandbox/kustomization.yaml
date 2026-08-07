@@ -1,10 +1,10 @@
 resources:
-- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.2/sandbox-with-extensions.yaml
+- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.4/sandbox-with-extensions.yaml
 
 # Core only:
-##- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.2/sandbox.yaml
+##- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.4/sandbox.yaml
 # Extensions (opt-in):
-##- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.2/extensions.yaml
+##- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.5.4/extensions.yaml
 
 # older files named manifest.yaml & extensions.yaml
 ##- https://github.com/kubernetes-sigs/agent-sandbox/releases/download/v0.4.6/manifest.yaml
