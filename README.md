@@ -1,3 +1,5 @@
+
+
 ## Fleet Awesome
 
 A curated list of minimal reproducible examples, usable via SUSE Rancher Fleet. All assets are quick and minimal, focusing on a local lab environment. Customization with flexible config through secrets or downstream cluster `ConfigMap` objects. By default the options for the Bundles, _or snippets, recipes,_ are opnionated towards operational efficiency, proof-of-concepts or pilot experiments.
@@ -22,7 +24,7 @@ Unlike other "awesome-something" lists, the role of Fleet is as a facilitator fo
  * Assign `Clusters` (`clusters.fleet.cattle.io`) to `ClusterGroups` with labels
    * Fleet pulls the repo data with a `GitJob`, then creates `Bundles` from `fleet.yaml` files for HelmCharts & Kustomizations
  * Final result is a `BundleDeployment` sent and deployed by the fleet-agent in the Downstream cluster for the target defined in the `ClusterGroup`
-   * Here _Target_ is a reference to a downstream Cluster and/or Namespaces on that cluster, depending on wether `Bundles` need to deploy namespaced or cluster-wide resources
+   * Here _Target_ is a reference to a downstream Cluster and/or Namespaces on that cluster, depending on whether `Bundles` need to deploy namespaced or cluster-wide resources
 
 _CRD Flow_
 
@@ -54,4 +56,3 @@ _Next Steps_
 * Future bundle topics like Elemental, GatewayAPI, ClusterAPI
 * wrap-up and enduser testing, teammate feedback for QA
 * QA, unit tests for charts and bundle templates
-
